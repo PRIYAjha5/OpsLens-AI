@@ -15,7 +15,7 @@ try:
     initialize_database()
     database_initialization_error = None
 except (sqlite3.Error, OSError):
-    database_initialization_error = str(error)
+    database_initialization_error = True
 
 st.sidebar.markdown(
     '<div class="ops-brand">OpsLens AI</div>'

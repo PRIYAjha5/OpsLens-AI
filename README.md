@@ -2,11 +2,11 @@
 
 OpsLens AI is a beginner-friendly college project for classifying technical incidents and keeping a simple incident history. It uses trained machine-learning models to predict an incident category and priority. When a Groq API key is configured, it can also generate a possible root-cause explanation.
 
-The application currently runs without login or user authentication. Opening `app.py` takes you directly to the Dashboard, and all pages are available from the sidebar navigation.
+The application opens directly on the Dashboard. All pages are available through the sidebar navigation without a login requirement.
 
 ## Features
 
-- Direct access to the dashboard and all application pages (no login required)
+- Direct access to the dashboard and application pages
 - About / Help page describing predictions, TF-IDF, and synthetic evaluation data
 - Incident submission with category and priority predictions
 - Optional AI-generated root-cause analysis
@@ -56,7 +56,7 @@ OpsLens-AI/
 └── requirements.txt               # Python package requirements
 ```
 
-The main app has one sidebar navigation menu. The files in `pages/` are directly accessible Streamlit page entry points and have no authentication checks.
+The main app has one sidebar navigation menu. The files in `pages/` are standalone Streamlit page entry points; the main app routes to the same views through its custom sidebar.
 The local database file `data/incidents.db`, virtual environment, caches, and local secret files are excluded from Git. The synthetic CSV is also used by the evaluation page to reconstruct reproducibility information when older saved reports lack it.
 
 ## Install
@@ -97,7 +97,7 @@ On Windows, after activating `.venv`, run:
 streamlit run app.py
 ```
 
-The app opens directly on the Dashboard. Use the sidebar to visit **Submit Incident**, **Incident History**, and **Model Evaluation**. Anyone who can open the app can use these pages because authentication is currently disabled.
+The app opens directly on the Dashboard. Use the sidebar to visit **Submit Incident**, **Incident History**, **Model Evaluation**, and **About / Help**.
 
 ## Run automated tests
 
@@ -131,7 +131,7 @@ To deploy later on Streamlit Community Cloud:
 1. Push the reviewed project to a GitHub repository.
 2. In Community Cloud, create an app from that repository and select `app.py` as the entry point.
 3. In Advanced settings, select Python 3.12 (the Community Cloud default at the time of writing).
-4. If you want Groq analysis, add the following TOML key in the app's **Secrets** settings. Enter the API key only in the Cloud secrets field; do not commit it.
+4. If you want Groq analysis, add its key in the app's **Secrets** settings. Enter it only in the Cloud secrets field; do not commit it.
 
    ```toml
    GROQ_API_KEY = "your_groq_api_key"

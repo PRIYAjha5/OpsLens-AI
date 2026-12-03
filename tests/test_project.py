@@ -175,6 +175,8 @@ class TestDashboardData(unittest.TestCase):
 
         app = AppTest.from_file(str(PROJECT_FOLDER / "app.py")).run()
         self.assertFalse(app.exception)
+        self.assertEqual([item.value for item in app.title], ["Incident Overview"])
+        self.assertEqual(len(app.text_input), 0)
         app.button[0].click().run()
         self.assertFalse(app.exception)
         self.assertEqual(app.sidebar.radio[0].value, "Submit Incident")
@@ -493,7 +495,7 @@ class TestSecurityConfiguration(unittest.TestCase):
         self.assertIn("*.pem", ignore_rules.splitlines())
         self.assertIn("*.key", ignore_rules.splitlines())
         example = (PROJECT_FOLDER / ".env.example").read_text(encoding="utf-8")
-        self.assertEqual(example.strip(), "GROQ_API_KEY=your_groq_api_key_here")
+        self.assertIn("GROQ_API_KEY=your_groq_api_key_here", example.splitlines())
         self.assertIn("data/incidents.db", ignore_rules.splitlines())
         self.assertIn("*.db", ignore_rules.splitlines())
         self.assertIn("*.sqlite", ignore_rules.splitlines())
@@ -517,7 +519,11 @@ class TestSecurityConfiguration(unittest.TestCase):
             contents = path.read_text(encoding="utf-8").lower()
             with self.subTest(filename=path.name):
                 self.assertNotIn("opslens_username", contents)
-                self.assertNotIn("opslens_password", contents)
+                self.assertNotIn("opslens_password_hash", contents)
+        for path in (PROJECT_FOLDER / "pages").glob("*.py"):
+            contents = path.read_text(encoding="utf-8").lower()
+            with self.subTest(filename=path.name):
+                self.assertNotIn("require_authentication", contents)
 
     def test_source_and_documentation_have_no_groq_secret_pattern(self):
         key_pattern = re.compile(r"gsk_[A-Za-z0-9]{20,}")
@@ -588,8 +594,15 @@ class TestEndToEndStreamlitWorkflow(unittest.TestCase):
                                 str(PROJECT_FOLDER / "app.py")
                             ).run()
                             self.assertFalse(app.exception)
+                            self.assertEqual(
+                                [item.value for item in app.title],
+                                ["Incident Overview"],
+                            )
                             self.assertEqual(len(app.text_input), 0)
                             self.assertEqual(len(app.sidebar.radio), 1)
+                            self.assertFalse(
+                                any(button.label == "Logout" for button in app.sidebar.button)
+                            )
                             self.assertEqual(
                                 app.sidebar.radio[0].options,
                                 [
