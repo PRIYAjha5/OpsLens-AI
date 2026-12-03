@@ -1,0 +1,1087 @@
+{
+  "version": "V3 tuned models",
+  "dataset": "synthetic educational sample data",
+  "test_size": 0.2,
+  "random_state": 42,
+  "cross_validation": {
+    "folds": 5,
+    "scoring": "f1_macro",
+    "selection_data": "training split only"
+  },
+  "averaging": "macro (each class has equal weight)",
+  "selected_models": {
+    "category": "logistic_regression",
+    "priority": "logistic_regression"
+  },
+  "tuning_details": {
+    "category": {
+      "logistic_regression": {
+        "best_parameters": {
+          "C": 0.1,
+          "class_weight": null
+        },
+        "best_cv_macro_f1": 1.0,
+        "candidates": [
+          {
+            "parameters": {
+              "C": 0.1,
+              "class_weight": null
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 0.1,
+              "class_weight": "balanced"
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 1.0,
+              "class_weight": null
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 1.0,
+              "class_weight": "balanced"
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 10.0,
+              "class_weight": null
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 10.0,
+              "class_weight": "balanced"
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          }
+        ]
+      },
+      "random_forest": {
+        "best_parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "n_estimators": 100
+        },
+        "best_cv_macro_f1": 0.987450980392157,
+        "candidates": [
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.987450980392157,
+            "std_cv_macro_f1": 0.015369347405698371
+          },
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9811764705882353,
+            "std_cv_macro_f1": 0.015369347405698354
+          },
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 2,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.9811764705882353,
+            "std_cv_macro_f1": 0.015369347405698354
+          },
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 2,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9811764705882353,
+            "std_cv_macro_f1": 0.015369347405698354
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 1,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.987450980392157,
+            "std_cv_macro_f1": 0.015369347405698371
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 1,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9811764705882353,
+            "std_cv_macro_f1": 0.015369347405698354
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 2,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.9811764705882353,
+            "std_cv_macro_f1": 0.015369347405698354
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 2,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9811764705882353,
+            "std_cv_macro_f1": 0.015369347405698354
+          }
+        ]
+      }
+    },
+    "priority": {
+      "logistic_regression": {
+        "best_parameters": {
+          "C": 1.0,
+          "class_weight": null
+        },
+        "best_cv_macro_f1": 1.0,
+        "candidates": [
+          {
+            "parameters": {
+              "C": 0.1,
+              "class_weight": null
+            },
+            "mean_cv_macro_f1": 0.987450980392157,
+            "std_cv_macro_f1": 0.015369347405698317
+          },
+          {
+            "parameters": {
+              "C": 0.1,
+              "class_weight": "balanced"
+            },
+            "mean_cv_macro_f1": 0.987450980392157,
+            "std_cv_macro_f1": 0.015369347405698317
+          },
+          {
+            "parameters": {
+              "C": 1.0,
+              "class_weight": null
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 1.0,
+              "class_weight": "balanced"
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 10.0,
+              "class_weight": null
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          },
+          {
+            "parameters": {
+              "C": 10.0,
+              "class_weight": "balanced"
+            },
+            "mean_cv_macro_f1": 1.0,
+            "std_cv_macro_f1": 0.0
+          }
+        ]
+      },
+      "random_forest": {
+        "best_parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "n_estimators": 100
+        },
+        "best_cv_macro_f1": 0.9683286647992532,
+        "candidates": [
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.9683286647992532,
+            "std_cv_macro_f1": 0.04918096780446317
+          },
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9620541549953316,
+            "std_cv_macro_f1": 0.04667763148298045
+          },
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 2,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.9620541549953316,
+            "std_cv_macro_f1": 0.04667763148298045
+          },
+          {
+            "parameters": {
+              "max_depth": null,
+              "min_samples_leaf": 2,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9550623164245456,
+            "std_cv_macro_f1": 0.06016167464176534
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 1,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.9683286647992532,
+            "std_cv_macro_f1": 0.04918096780446317
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 1,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9681347410759177,
+            "std_cv_macro_f1": 0.049556884917777044
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 2,
+              "n_estimators": 100
+            },
+            "mean_cv_macro_f1": 0.9620541549953316,
+            "std_cv_macro_f1": 0.04667763148298045
+          },
+          {
+            "parameters": {
+              "max_depth": 20,
+              "min_samples_leaf": 2,
+              "n_estimators": 200
+            },
+            "mean_cv_macro_f1": 0.9550623164245456,
+            "std_cv_macro_f1": 0.06016167464176534
+          }
+        ]
+      }
+    }
+  },
+  "test_evaluation": {
+    "category": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Auth",
+        "Database",
+        "Network",
+        "UI"
+      ],
+      "classification_report": {
+        "Auth": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Database": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Network": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "UI": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        }
+      }
+    },
+    "priority": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "classification_report": {
+        "P1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "P2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12.0
+        },
+        "P3": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "P4": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        }
+      }
+    }
+  },
+  "comparison": {
+    "Logistic Regression (V1)": {
+      "category": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Auth",
+          "Database",
+          "Network",
+          "UI"
+        ],
+        "classification_report": {
+          "Auth": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Database": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "UI": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      },
+      "priority": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "classification_report": {
+          "P1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "P2": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "P3": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "P4": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      }
+    },
+    "Random Forest (V2)": {
+      "category": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Auth",
+          "Database",
+          "Network",
+          "UI"
+        ],
+        "classification_report": {
+          "Auth": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Database": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "UI": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      },
+      "priority": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "classification_report": {
+          "P1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "P2": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "P3": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "P4": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      }
+    },
+    "Multinomial Naive Bayes (V2)": {
+      "category": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Auth",
+          "Database",
+          "Network",
+          "UI"
+        ],
+        "classification_report": {
+          "Auth": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Database": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "UI": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      },
+      "priority": {
+        "accuracy": 0.975,
+        "precision_macro": 0.9807692307692308,
+        "recall_macro": 0.9791666666666666,
+        "f1_macro": 0.9791304347826086,
+        "confusion_matrix": [
+          [
+            11,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "classification_report": {
+          "P1": {
+            "precision": 1.0,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.9565217391304348,
+            "support": 12.0
+          },
+          "P2": {
+            "precision": 0.9230769230769231,
+            "recall": 1.0,
+            "f1-score": 0.96,
+            "support": 12.0
+          },
+          "P3": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "P4": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "accuracy": 0.975,
+          "macro avg": {
+            "precision": 0.9807692307692308,
+            "recall": 0.9791666666666666,
+            "f1-score": 0.9791304347826086,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 0.976923076923077,
+            "recall": 0.975,
+            "f1-score": 0.9749565217391304,
+            "support": 40.0
+          }
+        }
+      }
+    },
+    "Tuned models (V3; selected per task)": {
+      "category": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Auth",
+          "Database",
+          "Network",
+          "UI"
+        ],
+        "classification_report": {
+          "Auth": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Database": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "UI": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      },
+      "priority": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "classification_report": {
+          "P1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "P2": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "P3": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "P4": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+          }
+        }
+      }
+    }
+  },
+  "saved_models": {
+    "category": "v3_category_logistic_regression.joblib",
+    "priority": "v3_priority_logistic_regression.joblib",
+    "vectorizer": "v3_tfidf_vectorizer.joblib"
+  }
+}

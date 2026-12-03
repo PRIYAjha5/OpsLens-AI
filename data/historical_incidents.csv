@@ -1,0 +1,201 @@
+incident_id,description,category,priority
+INC-001,"The campus Wi-Fi drops connections every few minutes. This means it is unreachable across all sites, stopping core operations.",Network,P1
+INC-002,"The office VPN drops connections every few minutes. This means it has lost both uplinks, leaving company services offline.",Network,P1
+INC-003,The branch router drops connections every few minutes. This means it cannot carry production traffic for any department.,Network,P1
+INC-004,"The DNS service drops connections every few minutes. This means it is unreachable across all sites, stopping core operations.",Network,P1
+INC-005,"The load balancer drops connections every few minutes. This means it has lost both uplinks, leaving company services offline.",Network,P1
+INC-006,The campus Wi-Fi cannot resolve internal host names. This means it cannot carry production traffic for any department.,Network,P1
+INC-007,"The office VPN cannot resolve internal host names. This means it is unreachable across all sites, stopping core operations.",Network,P1
+INC-008,"The branch router cannot resolve internal host names. This means it has lost both uplinks, leaving company services offline.",Network,P1
+INC-009,The DNS service cannot resolve internal host names. This means it cannot carry production traffic for any department.,Network,P1
+INC-010,"The load balancer cannot resolve internal host names. This means it is unreachable across all sites, stopping core operations.",Network,P1
+INC-011,"The campus Wi-Fi shows unusually high packet loss. This means it has lost both uplinks, leaving company services offline.",Network,P1
+INC-012,The office VPN shows unusually high packet loss. This means it cannot carry production traffic for any department.,Network,P1
+INC-013,"The branch router shows unusually high packet loss. This means it is unreachable across all sites, stopping core operations.",Network,P1
+INC-014,The DNS service shows unusually high packet loss. This means it is causing repeated delays for a busy department.,Network,P2
+INC-015,"The load balancer shows unusually high packet loss. This means it is affecting a shared service, though a backup route is available.",Network,P2
+INC-016,The campus Wi-Fi fails to assign an IP address. This means it is disrupting an important service for several teams.,Network,P2
+INC-017,The office VPN fails to assign an IP address. This means it is causing repeated delays for a busy department.,Network,P2
+INC-018,"The branch router fails to assign an IP address. This means it is affecting a shared service, though a backup route is available.",Network,P2
+INC-019,The DNS service fails to assign an IP address. This means it is disrupting an important service for several teams.,Network,P2
+INC-020,The load balancer fails to assign an IP address. This means it is causing repeated delays for a busy department.,Network,P2
+INC-021,"The campus Wi-Fi routes traffic through an unavailable gateway. This means it is affecting a shared service, though a backup route is available.",Network,P2
+INC-022,The office VPN routes traffic through an unavailable gateway. This means it is disrupting an important service for several teams.,Network,P2
+INC-023,The branch router routes traffic through an unavailable gateway. This means it is causing repeated delays for a busy department.,Network,P2
+INC-024,"The DNS service routes traffic through an unavailable gateway. This means it is affecting a shared service, though a backup route is available.",Network,P2
+INC-025,The load balancer routes traffic through an unavailable gateway. This means it is disrupting an important service for several teams.,Network,P2
+INC-026,The campus Wi-Fi has latency spikes during requests. This means it is causing repeated delays for a busy department.,Network,P2
+INC-027,The office VPN has latency spikes during requests. This means it has a workaround through the secondary network.,Network,P3
+INC-028,"The branch router has latency spikes during requests. This means it is affecting a small group, who can reconnect after retrying.",Network,P3
+INC-029,The DNS service has latency spikes during requests. This means it is slowing one office but work can continue.,Network,P3
+INC-030,The load balancer has latency spikes during requests. This means it has a workaround through the secondary network.,Network,P3
+INC-031,"The campus Wi-Fi rejects connections from approved devices. This means it is affecting a small group, who can reconnect after retrying.",Network,P3
+INC-032,The office VPN rejects connections from approved devices. This means it is slowing one office but work can continue.,Network,P3
+INC-033,The branch router rejects connections from approved devices. This means it has a workaround through the secondary network.,Network,P3
+INC-034,"The DNS service rejects connections from approved devices. This means it is affecting a small group, who can reconnect after retrying.",Network,P3
+INC-035,The load balancer rejects connections from approved devices. This means it is slowing one office but work can continue.,Network,P3
+INC-036,The campus Wi-Fi loses its link after a brief outage. This means it has a workaround through the secondary network.,Network,P3
+INC-037,"The office VPN loses its link after a brief outage. This means it is affecting a small group, who can reconnect after retrying.",Network,P3
+INC-038,The branch router loses its link after a brief outage. This means it is slowing one office but work can continue.,Network,P3
+INC-039,The DNS service loses its link after a brief outage. This means it is a minor connectivity complaint with normal service available.,Network,P4
+INC-040,The load balancer loses its link after a brief outage. This means it affects one device and has no impact on other users.,Network,P4
+INC-041,The campus Wi-Fi cannot reach the primary application subnet. This means it causes a brief delay with an easy reconnect workaround.,Network,P4
+INC-042,The office VPN cannot reach the primary application subnet. This means it is a minor connectivity complaint with normal service available.,Network,P4
+INC-043,The branch router cannot reach the primary application subnet. This means it affects one device and has no impact on other users.,Network,P4
+INC-044,The DNS service cannot reach the primary application subnet. This means it causes a brief delay with an easy reconnect workaround.,Network,P4
+INC-045,The load balancer cannot reach the primary application subnet. This means it is a minor connectivity complaint with normal service available.,Network,P4
+INC-046,The campus Wi-Fi reports intermittent wireless authentication timeouts. This means it affects one device and has no impact on other users.,Network,P4
+INC-047,The office VPN reports intermittent wireless authentication timeouts. This means it causes a brief delay with an easy reconnect workaround.,Network,P4
+INC-048,The branch router reports intermittent wireless authentication timeouts. This means it is a minor connectivity complaint with normal service available.,Network,P4
+INC-049,The DNS service reports intermittent wireless authentication timeouts. This means it affects one device and has no impact on other users.,Network,P4
+INC-050,The load balancer reports intermittent wireless authentication timeouts. This means it causes a brief delay with an easy reconnect workaround.,Network,P4
+INC-051,"The customer database returns a connection timeout. This means it is unavailable to all production services, blocking core transactions.",Database,P1
+INC-052,The reporting database returns a connection timeout. This means it has stopped order processing across the company.,Database,P1
+INC-053,The orders database returns a connection timeout. This means it cannot serve production reads or writes for any team.,Database,P1
+INC-054,"The database replica returns a connection timeout. This means it is unavailable to all production services, blocking core transactions.",Database,P1
+INC-055,The connection pool returns a connection timeout. This means it has stopped order processing across the company.,Database,P1
+INC-056,The customer database rejects a valid query with a syntax error. This means it cannot serve production reads or writes for any team.,Database,P1
+INC-057,"The reporting database rejects a valid query with a syntax error. This means it is unavailable to all production services, blocking core transactions.",Database,P1
+INC-058,The orders database rejects a valid query with a syntax error. This means it has stopped order processing across the company.,Database,P1
+INC-059,The database replica rejects a valid query with a syntax error. This means it cannot serve production reads or writes for any team.,Database,P1
+INC-060,"The connection pool rejects a valid query with a syntax error. This means it is unavailable to all production services, blocking core transactions.",Database,P1
+INC-061,The customer database uses all available connections. This means it has stopped order processing across the company.,Database,P1
+INC-062,The reporting database uses all available connections. This means it cannot serve production reads or writes for any team.,Database,P1
+INC-063,"The orders database uses all available connections. This means it is unavailable to all production services, blocking core transactions.",Database,P1
+INC-064,"The database replica uses all available connections. This means it is delaying important transactions, with a read-only replica available.",Database,P2
+INC-065,The connection pool uses all available connections. This means it is causing widespread slowdowns in a business-critical service.,Database,P2
+INC-066,The customer database shows replication lag behind the primary. This means it is disrupting a major business workflow for several teams.,Database,P2
+INC-067,"The reporting database shows replication lag behind the primary. This means it is delaying important transactions, with a read-only replica available.",Database,P2
+INC-068,The orders database shows replication lag behind the primary. This means it is causing widespread slowdowns in a business-critical service.,Database,P2
+INC-069,The database replica shows replication lag behind the primary. This means it is disrupting a major business workflow for several teams.,Database,P2
+INC-070,"The connection pool shows replication lag behind the primary. This means it is delaying important transactions, with a read-only replica available.",Database,P2
+INC-071,The customer database returns duplicate rows in a report. This means it is causing widespread slowdowns in a business-critical service.,Database,P2
+INC-072,The reporting database returns duplicate rows in a report. This means it is disrupting a major business workflow for several teams.,Database,P2
+INC-073,"The orders database returns duplicate rows in a report. This means it is delaying important transactions, with a read-only replica available.",Database,P2
+INC-074,The database replica returns duplicate rows in a report. This means it is causing widespread slowdowns in a business-critical service.,Database,P2
+INC-075,The connection pool returns duplicate rows in a report. This means it is disrupting a major business workflow for several teams.,Database,P2
+INC-076,"The customer database fails during a transaction commit. This means it is delaying important transactions, with a read-only replica available.",Database,P2
+INC-077,The reporting database fails during a transaction commit. This means it is slowing a single team but does not block its work.,Database,P3
+INC-078,The orders database fails during a transaction commit. This means it is delaying one report while normal transactions continue.,Database,P3
+INC-079,The database replica fails during a transaction commit. This means it affects a limited set of queries with a manual workaround.,Database,P3
+INC-080,The connection pool fails during a transaction commit. This means it is slowing a single team but does not block its work.,Database,P3
+INC-081,The customer database takes too long to answer a search. This means it is delaying one report while normal transactions continue.,Database,P3
+INC-082,The reporting database takes too long to answer a search. This means it affects a limited set of queries with a manual workaround.,Database,P3
+INC-083,The orders database takes too long to answer a search. This means it is slowing a single team but does not block its work.,Database,P3
+INC-084,The database replica takes too long to answer a search. This means it is delaying one report while normal transactions continue.,Database,P3
+INC-085,The connection pool takes too long to answer a search. This means it affects a limited set of queries with a manual workaround.,Database,P3
+INC-086,The customer database cannot authenticate the application account. This means it is slowing a single team but does not block its work.,Database,P3
+INC-087,The reporting database cannot authenticate the application account. This means it is delaying one report while normal transactions continue.,Database,P3
+INC-088,The orders database cannot authenticate the application account. This means it affects a limited set of queries with a manual workaround.,Database,P3
+INC-089,The database replica cannot authenticate the application account. This means it affects a test record only; production data is available.,Database,P4
+INC-090,The connection pool cannot authenticate the application account. This means it affects one nonessential report and has no user-facing impact.,Database,P4
+INC-091,The customer database reports that a required table is missing. This means it is a minor query issue with a simple retry workaround.,Database,P4
+INC-092,The reporting database reports that a required table is missing. This means it affects a test record only; production data is available.,Database,P4
+INC-093,The orders database reports that a required table is missing. This means it affects one nonessential report and has no user-facing impact.,Database,P4
+INC-094,The database replica reports that a required table is missing. This means it is a minor query issue with a simple retry workaround.,Database,P4
+INC-095,The connection pool reports that a required table is missing. This means it affects a test record only; production data is available.,Database,P4
+INC-096,The customer database closes idle sessions before a job completes. This means it affects one nonessential report and has no user-facing impact.,Database,P4
+INC-097,The reporting database closes idle sessions before a job completes. This means it is a minor query issue with a simple retry workaround.,Database,P4
+INC-098,The orders database closes idle sessions before a job completes. This means it affects a test record only; production data is available.,Database,P4
+INC-099,The database replica closes idle sessions before a job completes. This means it affects one nonessential report and has no user-facing impact.,Database,P4
+INC-100,The connection pool closes idle sessions before a job completes. This means it is a minor query issue with a simple retry workaround.,Database,P4
+INC-101,The employee sign-in rejects correct passwords for active accounts. This means it prevents all staff from signing in to production systems.,Auth,P1
+INC-102,The single sign-on service rejects correct passwords for active accounts. This means it has disabled access to every critical service for all users.,Auth,P1
+INC-103,The password reset flow rejects correct passwords for active accounts. This means it blocks company-wide access to business operations.,Auth,P1
+INC-104,The multifactor prompt rejects correct passwords for active accounts. This means it prevents all staff from signing in to production systems.,Auth,P1
+INC-105,The session service rejects correct passwords for active accounts. This means it has disabled access to every critical service for all users.,Auth,P1
+INC-106,The employee sign-in redirects users back to the sign-in page. This means it blocks company-wide access to business operations.,Auth,P1
+INC-107,The single sign-on service redirects users back to the sign-in page. This means it prevents all staff from signing in to production systems.,Auth,P1
+INC-108,The password reset flow redirects users back to the sign-in page. This means it has disabled access to every critical service for all users.,Auth,P1
+INC-109,The multifactor prompt redirects users back to the sign-in page. This means it blocks company-wide access to business operations.,Auth,P1
+INC-110,The session service redirects users back to the sign-in page. This means it prevents all staff from signing in to production systems.,Auth,P1
+INC-111,The employee sign-in does not deliver password reset codes. This means it has disabled access to every critical service for all users.,Auth,P1
+INC-112,The single sign-on service does not deliver password reset codes. This means it blocks company-wide access to business operations.,Auth,P1
+INC-113,The password reset flow does not deliver password reset codes. This means it prevents all staff from signing in to production systems.,Auth,P1
+INC-114,The multifactor prompt does not deliver password reset codes. This means it is disrupting sign-in for several teams; a backup login path works.,Auth,P2
+INC-115,The session service does not deliver password reset codes. This means it is blocking an important workflow for many active users.,Auth,P2
+INC-116,The employee sign-in fails to validate multifactor codes. This means it is preventing a large department from accessing its key tools.,Auth,P2
+INC-117,The single sign-on service fails to validate multifactor codes. This means it is disrupting sign-in for several teams; a backup login path works.,Auth,P2
+INC-118,The password reset flow fails to validate multifactor codes. This means it is blocking an important workflow for many active users.,Auth,P2
+INC-119,The multifactor prompt fails to validate multifactor codes. This means it is preventing a large department from accessing its key tools.,Auth,P2
+INC-120,The session service fails to validate multifactor codes. This means it is disrupting sign-in for several teams; a backup login path works.,Auth,P2
+INC-121,The employee sign-in expires sessions immediately after login. This means it is blocking an important workflow for many active users.,Auth,P2
+INC-122,The single sign-on service expires sessions immediately after login. This means it is preventing a large department from accessing its key tools.,Auth,P2
+INC-123,The password reset flow expires sessions immediately after login. This means it is disrupting sign-in for several teams; a backup login path works.,Auth,P2
+INC-124,The multifactor prompt expires sessions immediately after login. This means it is blocking an important workflow for many active users.,Auth,P2
+INC-125,The session service expires sessions immediately after login. This means it is preventing a large department from accessing its key tools.,Auth,P2
+INC-126,The employee sign-in locks accounts after a single attempt. This means it is disrupting sign-in for several teams; a backup login path works.,Auth,P2
+INC-127,The single sign-on service locks accounts after a single attempt. This means it has a workaround using recovery codes for affected users.,Auth,P3
+INC-128,"The password reset flow locks accounts after a single attempt. This means it affects a small group, who can sign in through the backup portal.",Auth,P3
+INC-129,The multifactor prompt locks accounts after a single attempt. This means it is delaying access for one team but work can continue.,Auth,P3
+INC-130,The session service locks accounts after a single attempt. This means it has a workaround using recovery codes for affected users.,Auth,P3
+INC-131,"The employee sign-in does not recognize users in the correct group. This means it affects a small group, who can sign in through the backup portal.",Auth,P3
+INC-132,The single sign-on service does not recognize users in the correct group. This means it is delaying access for one team but work can continue.,Auth,P3
+INC-133,The password reset flow does not recognize users in the correct group. This means it has a workaround using recovery codes for affected users.,Auth,P3
+INC-134,"The multifactor prompt does not recognize users in the correct group. This means it affects a small group, who can sign in through the backup portal.",Auth,P3
+INC-135,The session service does not recognize users in the correct group. This means it is delaying access for one team but work can continue.,Auth,P3
+INC-136,The employee sign-in shows an invalid token error. This means it has a workaround using recovery codes for affected users.,Auth,P3
+INC-137,"The single sign-on service shows an invalid token error. This means it affects a small group, who can sign in through the backup portal.",Auth,P3
+INC-138,The password reset flow shows an invalid token error. This means it is delaying access for one team but work can continue.,Auth,P3
+INC-139,The multifactor prompt shows an invalid token error. This means it is a low-impact sign-in complaint with access still available.,Auth,P4
+INC-140,The session service shows an invalid token error. This means it affects one test account and does not block other users.,Auth,P4
+INC-141,The employee sign-in sends users to an outdated identity provider. This means it causes a minor prompt issue with a simple refresh workaround.,Auth,P4
+INC-142,The single sign-on service sends users to an outdated identity provider. This means it is a low-impact sign-in complaint with access still available.,Auth,P4
+INC-143,The password reset flow sends users to an outdated identity provider. This means it affects one test account and does not block other users.,Auth,P4
+INC-144,The multifactor prompt sends users to an outdated identity provider. This means it causes a minor prompt issue with a simple refresh workaround.,Auth,P4
+INC-145,The session service sends users to an outdated identity provider. This means it is a low-impact sign-in complaint with access still available.,Auth,P4
+INC-146,The employee sign-in keeps prompting for credentials after success. This means it affects one test account and does not block other users.,Auth,P4
+INC-147,The single sign-on service keeps prompting for credentials after success. This means it causes a minor prompt issue with a simple refresh workaround.,Auth,P4
+INC-148,The password reset flow keeps prompting for credentials after success. This means it is a low-impact sign-in complaint with access still available.,Auth,P4
+INC-149,The multifactor prompt keeps prompting for credentials after success. This means it affects one test account and does not block other users.,Auth,P4
+INC-150,The session service keeps prompting for credentials after success. This means it causes a minor prompt issue with a simple refresh workaround.,Auth,P4
+INC-151,The service desk portal renders a blank panel after loading. This means it makes the main production interface unusable for all customers.,UI,P1
+INC-152,The account settings page renders a blank panel after loading. This means it prevents all users from completing the primary business workflow.,UI,P1
+INC-153,The incident list screen renders a blank panel after loading. This means it has broken the shared interface across every supported browser.,UI,P1
+INC-154,The mobile dashboard renders a blank panel after loading. This means it makes the main production interface unusable for all customers.,UI,P1
+INC-155,The checkout interface renders a blank panel after loading. This means it prevents all users from completing the primary business workflow.,UI,P1
+INC-156,The service desk portal does not respond when the save button is clicked. This means it has broken the shared interface across every supported browser.,UI,P1
+INC-157,The account settings page does not respond when the save button is clicked. This means it makes the main production interface unusable for all customers.,UI,P1
+INC-158,The incident list screen does not respond when the save button is clicked. This means it prevents all users from completing the primary business workflow.,UI,P1
+INC-159,The mobile dashboard does not respond when the save button is clicked. This means it has broken the shared interface across every supported browser.,UI,P1
+INC-160,The checkout interface does not respond when the save button is clicked. This means it makes the main production interface unusable for all customers.,UI,P1
+INC-161,The service desk portal overlaps text on smaller screens. This means it prevents all users from completing the primary business workflow.,UI,P1
+INC-162,The account settings page overlaps text on smaller screens. This means it has broken the shared interface across every supported browser.,UI,P1
+INC-163,The incident list screen overlaps text on smaller screens. This means it makes the main production interface unusable for all customers.,UI,P1
+INC-164,The mobile dashboard overlaps text on smaller screens. This means it is disrupting a key customer-facing page for many users.,UI,P2
+INC-165,The checkout interface overlaps text on smaller screens. This means it affects a major interface; a text-only fallback is available.,UI,P2
+INC-166,The service desk portal shows stale results after a filter change. This means it is preventing several teams from completing an important workflow.,UI,P2
+INC-167,The account settings page shows stale results after a filter change. This means it is disrupting a key customer-facing page for many users.,UI,P2
+INC-168,The incident list screen shows stale results after a filter change. This means it affects a major interface; a text-only fallback is available.,UI,P2
+INC-169,The mobile dashboard shows stale results after a filter change. This means it is preventing several teams from completing an important workflow.,UI,P2
+INC-170,The checkout interface shows stale results after a filter change. This means it is disrupting a key customer-facing page for many users.,UI,P2
+INC-171,The service desk portal displays an error banner on navigation. This means it affects a major interface; a text-only fallback is available.,UI,P2
+INC-172,The account settings page displays an error banner on navigation. This means it is preventing several teams from completing an important workflow.,UI,P2
+INC-173,The incident list screen displays an error banner on navigation. This means it is disrupting a key customer-facing page for many users.,UI,P2
+INC-174,The mobile dashboard displays an error banner on navigation. This means it affects a major interface; a text-only fallback is available.,UI,P2
+INC-175,The checkout interface displays an error banner on navigation. This means it is preventing several teams from completing an important workflow.,UI,P2
+INC-176,The service desk portal cuts off the bottom of a form. This means it is disrupting a key customer-facing page for many users.,UI,P2
+INC-177,The account settings page cuts off the bottom of a form. This means it is slowing a single workflow without blocking completion.,UI,P3
+INC-178,"The incident list screen cuts off the bottom of a form. This means it affects one page for a small group, who can use another screen.",UI,P3
+INC-179,The mobile dashboard cuts off the bottom of a form. This means it is inconvenient but users can complete the task in another browser.,UI,P3
+INC-180,The checkout interface cuts off the bottom of a form. This means it is slowing a single workflow without blocking completion.,UI,P3
+INC-181,"The service desk portal fails to open the details dialog. This means it affects one page for a small group, who can use another screen.",UI,P3
+INC-182,The account settings page fails to open the details dialog. This means it is inconvenient but users can complete the task in another browser.,UI,P3
+INC-183,The incident list screen fails to open the details dialog. This means it is slowing a single workflow without blocking completion.,UI,P3
+INC-184,"The mobile dashboard fails to open the details dialog. This means it affects one page for a small group, who can use another screen.",UI,P3
+INC-185,The checkout interface fails to open the details dialog. This means it is inconvenient but users can complete the task in another browser.,UI,P3
+INC-186,The service desk portal misaligns icons beside their labels. This means it is slowing a single workflow without blocking completion.,UI,P3
+INC-187,"The account settings page misaligns icons beside their labels. This means it affects one page for a small group, who can use another screen.",UI,P3
+INC-188,The incident list screen misaligns icons beside their labels. This means it is inconvenient but users can complete the task in another browser.,UI,P3
+INC-189,The mobile dashboard misaligns icons beside their labels. This means it is a cosmetic issue on a nonessential page.,UI,P4
+INC-190,The checkout interface misaligns icons beside their labels. This means it affects a minor visual detail and does not block any task.,UI,P4
+INC-191,The service desk portal freezes while a table is loading. This means it is visible only on one small screen size with a simple workaround.,UI,P4
+INC-192,The account settings page freezes while a table is loading. This means it is a cosmetic issue on a nonessential page.,UI,P4
+INC-193,The incident list screen freezes while a table is loading. This means it affects a minor visual detail and does not block any task.,UI,P4
+INC-194,The mobile dashboard freezes while a table is loading. This means it is visible only on one small screen size with a simple workaround.,UI,P4
+INC-195,The checkout interface freezes while a table is loading. This means it is a cosmetic issue on a nonessential page.,UI,P4
+INC-196,The service desk portal does not announce validation errors clearly. This means it affects a minor visual detail and does not block any task.,UI,P4
+INC-197,The account settings page does not announce validation errors clearly. This means it is visible only on one small screen size with a simple workaround.,UI,P4
+INC-198,The incident list screen does not announce validation errors clearly. This means it is a cosmetic issue on a nonessential page.,UI,P4
+INC-199,The mobile dashboard does not announce validation errors clearly. This means it affects a minor visual detail and does not block any task.,UI,P4
+INC-200,The checkout interface does not announce validation errors clearly. This means it is visible only on one small screen size with a simple workaround.,UI,P4
